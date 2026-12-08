@@ -1,6 +1,6 @@
 # Hi, I'm Trupti 
 
-**Software Engineer · Machine Learning & AI** — I build backend services, ML pipelines and LLM applications (RAG, voice AI, agents) with Python, FastAPI and AWS.
+**Software Engineer · AI Infrastructure.** From model to production: I serve models on GPUs (vLLM, Triton), measure TTFT, throughput and tail latency, and ship the LLM apps (RAG, voice AI, agents) that run on them.
 
 🎓 M.S. Information Systems, Santa Clara University (2026, GPA 3.88) · 🏆 AWS INRIX Hackathon winner · ☁️ 4× Salesforce certified  
 📍 Santa Clara, CA · Open to **software engineering and AI/ML roles**
