@@ -13,6 +13,7 @@
 
 | Project | Purpose | Built with |
 |---|---|---|
+| **[Term-Deposit Lead Scoring](https://github.com/TruptiLone/term-deposit-lead-scoring)** | Predicts which bank customers will say yes to a term deposit and serves the model like a production system, load-tested with perf_analyzer: dynamic batching lifted throughput from about 630 to 3,100 req/s at 64 concurrent requests and cut p99 latency from 124 to 34 ms. | Python · scikit-learn · ONNX · NVIDIA Triton · FastAPI · Docker |
 | **[CaféPilot](https://github.com/TruptiLone/cafepilot)** | Unified AI assistant for independent cafés, built from owner pain-point research: forecasts event demand, plans stock and staff, and checks deliveries through Meta glasses, with owner approval on every change. Meta Global AI Developer Hackathon (idea selected in the first 20K; one of 5,300 submissions). | Python · Meta Muse · SAM 3.1 · Meta glasses · Postgres · React |
 | **[AI Realtor Voice Assistant](https://github.com/TruptiLone/ai-realtor-voice-assistant)** | Lets home buyers tour a listing on their own and get instant spoken answers about the property and neighborhood, so they don't wait on a busy agent at open houses. I built the backend and AI pipeline. | FastAPI · WebSockets · LangChain · FAISS · Whisper · ElevenLabs |
 | **[Studentlytics](https://github.com/TruptiLone/AWS-Hackathon)** 🏆 | Helps instructors understand classroom engagement from class video without manual observation. **AWS INRIX Hackathon winner**. | AWS Lambda · Step Functions · Rekognition · DynamoDB · Bedrock · React |
